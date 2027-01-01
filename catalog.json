@@ -99,6 +99,10 @@
   [
    "DD-NZ-ENVRCRANPDES-149",
    4
+  ],
+  [
+   "DD-USPA-ENVRCRANPDES-149",
+   4
   ]
  ],
  "cabinets": [
@@ -9295,6 +9299,14 @@
    "skus_key": "DD-NZ-ENVRCRANPDES-149",
    "skus_added": [
     "DD-NZ-ENVRCRANPDES-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:46:08Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USPA-ENVRCRANPDES-149",
+   "skus_added": [
+    "DD-USPA-ENVRCRANPDES-149"
    ]
   }
  ]
