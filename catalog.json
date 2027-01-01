@@ -2,7 +2,7 @@
  "circle": "eia_safety_engineering",
  "name": "EIA & Safety Engineering Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 847,
+ "cabinets_total": 855,
  "skus": [
   [
    "DD-USFED-ENVRCRANPDES-EPAFRS-149",
@@ -86,6 +86,14 @@
   ],
   [
    "DD-EU-WASTEPERMITENF-E2P-149",
+   4
+  ],
+  [
+   "DD-EU-FOODAGRIFACILI-E2P-149",
+   4
+  ],
+  [
+   "DD-AU-MININGSAFETY-INV-149",
    4
   ]
  ],
@@ -9266,6 +9274,15 @@
    "skus_key": "DD-EU-WASTEPERMITENF-E2P-149",
    "skus_added": [
     "DD-EU-WASTEPERMITENF-E2P-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:11:06Z",
+   "cabinets_added": 8,
+   "skus_key": "DD-AU-MININGSAFETY-INV-149,DD-EU-FOODAGRIFACILI-E2P-149",
+   "skus_added": [
+    "DD-EU-FOODAGRIFACILI-E2P-149",
+    "DD-AU-MININGSAFETY-INV-149"
    ]
   }
  ]
