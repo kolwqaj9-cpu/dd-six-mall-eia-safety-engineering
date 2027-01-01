@@ -38,3 +38,5 @@
 
 - DD-EU-FOODAGRIFACILI-E2P-149 (2074 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-EU-FOODAGRIFACILI-E2P-149&gate=certificate&src=mall_eia_safety_engineering
 - DD-AU-MININGSAFETY-INV-149 (2427 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-AU-MININGSAFETY-INV-149&gate=certificate&src=mall_eia_safety_engineering
+
+- DD-NZ-ENVRCRANPDES-149 (251 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-NZ-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
