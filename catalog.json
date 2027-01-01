@@ -103,6 +103,14 @@
   [
    "DD-USPA-ENVRCRANPDES-149",
    4
+  ],
+  [
+   "DD-USFL-ENVRCRANPDES-149",
+   4
+  ],
+  [
+   "DD-USWA-ENVRCRANPDES-149",
+   4
   ]
  ],
  "cabinets": [
@@ -9307,6 +9315,15 @@
    "skus_key": "DD-USPA-ENVRCRANPDES-149",
    "skus_added": [
     "DD-USPA-ENVRCRANPDES-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T18:08:28Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFL-ENVRCRANPDES-149,DD-USWA-ENVRCRANPDES-149",
+   "skus_added": [
+    "DD-USFL-ENVRCRANPDES-149",
+    "DD-USWA-ENVRCRANPDES-149"
    ]
   }
  ]
