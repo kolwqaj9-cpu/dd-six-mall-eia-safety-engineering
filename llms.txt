@@ -24,3 +24,14 @@
 - DD-USCA-CHEMICALSSEVES-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-149&gate=certificate&src=mall_eia_safety_engineering
 - DD-GB-FOODAGRIFACILI-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-FOODAGRIFACILI-149&gate=certificate&src=mall_eia_safety_engineering
 - DD-USFED-FOODAGRIFACILI-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-FOODAGRIFACILI-149&gate=certificate&src=mall_eia_safety_engineering
+
+## Dual-Gear Increment 2027-01-01
+- DD-USFED-ENVRCRANPDES-149 (15131 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
+- DD-FR-ENVRCRANPDES-149 (8048 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-FR-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
+- New cabinets this increment: 8
+
+- DD-GLOBAL-ENVRCRANPDES-EPAFRS-149 (57111 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENVRCRANPDES-EPAFRS-149&gate=certificate&src=mall_eia_safety_engineering
+- DD-GLOBAL-ENVRCRANPDES-RCRAHAND-149 (19397 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENVRCRANPDES-RCRAHAND-149&gate=certificate&src=mall_eia_safety_engineering
+- DD-GLOBAL-ENVRCRANPDES-INC-149 (5002 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENVRCRANPDES-INC-149&gate=certificate&src=mall_eia_safety_engineering
+
+- DD-EU-WASTEPERMITENF-E2P-149 (3425 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-EU-WASTEPERMITENF-E2P-149&gate=certificate&src=mall_eia_safety_engineering
