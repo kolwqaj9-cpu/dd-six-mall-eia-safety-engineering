@@ -45,3 +45,5 @@
 
 - DD-USFL-ENVRCRANPDES-149 (3740 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFL-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
 - DD-USWA-ENVRCRANPDES-149 (2973 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USWA-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
+
+- DD-USNC-ENVRCRANPDES-149 (2214 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USNC-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
