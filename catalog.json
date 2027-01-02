@@ -131,6 +131,10 @@
   [
    "DD-USOK-ENVRCRANPDES-INV-149",
    4
+  ],
+  [
+   "DD-USIL-ENVRCRANPDES-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -9377,6 +9381,14 @@
    "skus_key": "DD-USOK-ENVRCRANPDES-INV-149",
    "skus_added": [
     "DD-USOK-ENVRCRANPDES-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T01:38:23Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USIL-ENVRCRANPDES-INV-149",
+   "skus_added": [
+    "DD-USIL-ENVRCRANPDES-INV-149"
    ]
   }
  ]
