@@ -2,7 +2,7 @@
  "circle": "eia_safety_engineering",
  "name": "EIA & Safety Engineering Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 875,
+ "cabinets_total": 879,
  "skus": [
   [
    "DD-USFED-ENVRCRANPDES-EPAFRS-149",
@@ -158,6 +158,14 @@
   ],
   [
    "DD-USFED-MININGSAFETY-E2P-149",
+   4
+  ],
+  [
+   "DD-USFED-FOODAGRIFACILI-INV-149",
+   4
+  ],
+  [
+   "DD-USFED-FOODAGRIFACILI-E2P-149",
    4
   ]
  ],
@@ -9461,6 +9469,15 @@
    "skus_key": "DD-USFED-MININGSAFETY-E2P-149",
    "skus_added": [
     "DD-USFED-MININGSAFETY-E2P-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T06:00:25Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-FOODAGRIFACILI-E2P-149,DD-USFED-FOODAGRIFACILI-INV-149",
+   "skus_added": [
+    "DD-USFED-FOODAGRIFACILI-INV-149",
+    "DD-USFED-FOODAGRIFACILI-E2P-149"
    ]
   }
  ]
