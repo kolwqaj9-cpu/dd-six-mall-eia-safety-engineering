@@ -56,3 +56,5 @@
 - DD-USOK-ENVRCRANPDES-INV-149 (636 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USOK-ENVRCRANPDES-INV-149&gate=certificate&src=mall_eia_safety_engineering
 
 - DD-USIL-ENVRCRANPDES-INV-149 (511 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USIL-ENVRCRANPDES-INV-149&gate=certificate&src=dg2_eia_safety_engineering_INV&cid=6D%7CEU%7Cenv_rcra_npdes%7Cformal_z3_highs%7COED%7Cclo_legal%7Cactuarial_cat_underwriting
+
+- DD-USMD-ENVRCRANPDES-INV-149 (428 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USMD-ENVRCRANPDES-INV-149&gate=certificate&src=dg2_eia_safety_engineering_INV&cid=6D%7CUS_FED%7Cenv_rcra_npdes%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering
