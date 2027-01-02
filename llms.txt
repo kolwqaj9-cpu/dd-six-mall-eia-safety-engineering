@@ -62,3 +62,9 @@
 - DD-USPA-ENVRCRANPDES-INV-149 (246 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USPA-ENVRCRANPDES-INV-149&gate=certificate&src=dg2_eia_safety_engineering_INV&cid=6D%7CUS_FED%7Cenv_rcra_npdes%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering
 
 - DD-USFED-ENVRCRANPDES-INV-149 (7013 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENVRCRANPDES-INV-149&gate=certificate&src=dg2_eia_safety_engineering_INV&cid=6D%7CUS_FED%7Cenv_rcra_npdes%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DBID_
+
+- DD-USCA-ENVRCRANPDES-E2P-149 (1911 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USCA-ENVRCRANPDES-E2P-149&gate=certificate&src=dg2_eia_safety_engineering_E2P&cid=6D%7CUS_CA%7Cenv_rcra_npdes%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DBID_
+
+- DD-USTX-ENVRCRANPDES-E2P-149 (638 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USTX-ENVRCRANPDES-E2P-149&gate=certificate&src=dg2_eia_safety_engineering_E2P&cid=6D%7CUS_TX%7Cenv_rcra_npdes%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DBID_
+
+- DD-USFED-MININGSAFETY-E2P-149 (484 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-MININGSAFETY-E2P-149&gate=certificate&src=dg2_eia_safety_engineering_E2P&cid=6D%7CUS_FED%7Cmining_safety%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DLITI
