@@ -2,7 +2,7 @@
  "circle": "eia_safety_engineering",
  "name": "EIA & Safety Engineering Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 859,
+ "cabinets_total": 863,
  "skus": [
   [
    "DD-USFED-ENVRCRANPDES-EPAFRS-149",
@@ -138,6 +138,14 @@
   ],
   [
    "DD-USMD-ENVRCRANPDES-INV-149",
+   4
+  ],
+  [
+   "DD-USPA-ENVRCRANPDES-INV-149",
+   4
+  ],
+  [
+   "DD-USFED-ENVRCRANPDES-INV-149",
    4
   ]
  ],
@@ -9401,6 +9409,22 @@
    "skus_key": "DD-USMD-ENVRCRANPDES-INV-149",
    "skus_added": [
     "DD-USMD-ENVRCRANPDES-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T03:15:54Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USPA-ENVRCRANPDES-INV-149",
+   "skus_added": [
+    "DD-USPA-ENVRCRANPDES-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T04:08:33Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-ENVRCRANPDES-INV-149",
+   "skus_added": [
+    "DD-USFED-ENVRCRANPDES-INV-149"
    ]
   }
  ]
