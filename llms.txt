@@ -50,3 +50,5 @@
 
 - DD-USNJ-ENVRCRANPDES-149 (674 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USNJ-ENVRCRANPDES-149&gate=certificate&src=mall_eia_safety_engineering
 - DD-USWA-ENVRCRANPDES-INV-149 (1081 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USWA-ENVRCRANPDES-INV-149&gate=certificate&src=mall_eia_safety_engineering
+
+- DD-USFED-ENVRCRANPDES-E2P-149 (74736 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENVRCRANPDES-E2P-149&gate=certificate&src=mall_eia_safety_engineering
