@@ -123,6 +123,10 @@
   [
    "DD-USWA-ENVRCRANPDES-INV-149",
    4
+  ],
+  [
+   "DD-USFED-ENVRCRANPDES-E2P-149",
+   4
   ]
  ],
  "cabinets": [
@@ -9353,6 +9357,14 @@
    "skus_added": [
     "DD-USNJ-ENVRCRANPDES-149",
     "DD-USWA-ENVRCRANPDES-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T00:44:04Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-ENVRCRANPDES-E2P-149",
+   "skus_added": [
+    "DD-USFED-ENVRCRANPDES-E2P-149"
    ]
   }
  ]
