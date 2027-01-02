@@ -68,3 +68,6 @@
 - DD-USTX-ENVRCRANPDES-E2P-149 (638 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USTX-ENVRCRANPDES-E2P-149&gate=certificate&src=dg2_eia_safety_engineering_E2P&cid=6D%7CUS_TX%7Cenv_rcra_npdes%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DBID_
 
 - DD-USFED-MININGSAFETY-E2P-149 (484 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-MININGSAFETY-E2P-149&gate=certificate&src=dg2_eia_safety_engineering_E2P&cid=6D%7CUS_FED%7Cmining_safety%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DLITI
+
+- DD-USFED-FOODAGRIFACILI-INV-149 (355 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USFED-FOODAGRIFACILI-INV-149&gate=certificate&src=dg2_eia_safety_engineering_INV&cid=6D%7CUS_FED%7Cfood_agri_facility%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DANNU
+- DD-USFED-FOODAGRIFACILI-E2P-149 (511 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-FOODAGRIFACILI-E2P-149&gate=certificate&src=dg2_eia_safety_engineering_E2P&cid=6D%7CUS_FED%7Cfood_agri_facility%7Cformal_z3_highs%7CFollowTheMoney%7Cclo_legal%7Ceia_safety_engineering%7CD7%3DANNU
