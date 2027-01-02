@@ -2,7 +2,7 @@
  "circle": "eia_safety_engineering",
  "name": "EIA & Safety Engineering Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 863,
+ "cabinets_total": 875,
  "skus": [
   [
    "DD-USFED-ENVRCRANPDES-EPAFRS-149",
@@ -146,6 +146,18 @@
   ],
   [
    "DD-USFED-ENVRCRANPDES-INV-149",
+   4
+  ],
+  [
+   "DD-USCA-ENVRCRANPDES-E2P-149",
+   4
+  ],
+  [
+   "DD-USTX-ENVRCRANPDES-E2P-149",
+   4
+  ],
+  [
+   "DD-USFED-MININGSAFETY-E2P-149",
    4
   ]
  ],
@@ -9425,6 +9437,30 @@
    "skus_key": "DD-USFED-ENVRCRANPDES-INV-149",
    "skus_added": [
     "DD-USFED-ENVRCRANPDES-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T04:15:47Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USCA-ENVRCRANPDES-E2P-149",
+   "skus_added": [
+    "DD-USCA-ENVRCRANPDES-E2P-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:39:32Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USTX-ENVRCRANPDES-E2P-149",
+   "skus_added": [
+    "DD-USTX-ENVRCRANPDES-E2P-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:45:52Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-MININGSAFETY-E2P-149",
+   "skus_added": [
+    "DD-USFED-MININGSAFETY-E2P-149"
    ]
   }
  ]
